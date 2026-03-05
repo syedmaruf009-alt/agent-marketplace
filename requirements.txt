@@ -1,0 +1,8 @@
+django
+djangorestframework
+psycopg2-binary
+flask
+streamlit
+requests
+python-dotenv
+openai
